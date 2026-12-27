@@ -1,0 +1,17 @@
+{
+  "name": "relay-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Durable AI workflow orchestration capstone",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "dev": "node src/server.js",
+    "seed": "node src/seed.js",
+    "mock-world": "python scripts/mock_world.py --port 9210",
+    "smoke": "python scripts/smoke_test.py --url http://localhost:3100",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.5" }
+}
